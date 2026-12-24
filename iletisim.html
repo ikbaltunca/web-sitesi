@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>İletişim | Ertek Otomasyon</title>
+  <link rel="stylesheet" href="iletisim.css">
+</head>
+<body>
+  <header>
+    <div class="marka">
+      <h1>Ertek Otomasyon</h1>
+      <p>Endüstriyel otomasyonda güvenilir çözüm ortağınız.</p>
+    </div>
+
+    <img class="header-gorsel" src="download.png" alt="Ertek Otomasyon görseli">
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="hizmetler.html">Hizmetler</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>İletişim</h2>
+    <p>Teklif ve bilgi için bize ulaşabilirsiniz.</p>
+
+    <section class="iletisim">
+      <div class="kutu">
+        <h3>İletişim bilgileri</h3>
+       <address>
+          <p><span class="ikon">📍</span> Adres: Yıldırım Mah. Tunaboylu Sk. No:22A, Bayrampaşa İSTANBUL</p>
+          <p>
+            <span class="ikon">📞</span> Telefon: <a href="tel:+905326660073">0532 666 00 73</a>
+            <button type="button" class="kopyala-btn" data-kopyala="0532 666 00 73">Kopyala</button>
+          </p>
+          <p>
+            <span class="ikon">✉️</span> E-posta: <a href="mailto:info@ertekotomasyon.com">info@ertekotomasyon.com</a>
+            <button type="button" class="kopyala-btn" data-kopyala="info@ertekotomasyon.com">Kopyala</button>
+          </p>
+        </address>
+
+
+
+      </div>
+
+      <div class="kutu"> 
+        <h3>Çalışma saatleri</h3>
+        <p id="durum-bilgisi" style="font-weight: bold; margin-bottom: 10px;"></p>
+        <table>
+          <tr>
+            <th>Gün</th>
+            <th>Saat</th>
+          </tr>
+          <tr>
+            <td>Pazartesi - Cuma</td>
+            <td>08:30 - 18:00</td>
+          </tr>
+          <tr>
+            <td>Cumartesi</td>
+            <td>09:00 - 14:00</td>
+          </tr>
+          <tr>
+            <td>Pazar</td>
+            <td>Kapalı</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="kutu">
+        <h3>Hızlı Teklif Formu</h3>
+        <form id="teklif-formu">
+          <div class="form-grup">
+            <label for="ad-soyad">Adınız Soyadınız:</label>
+            <input type="text" id="ad-soyad" placeholder="Örn: Ahmet Yılmaz">
+          </div>
+
+          <div class="form-grup">
+            <label for="eposta">E-posta Adresiniz:</label>
+            <input type="text" id="eposta" placeholder="Örn: ahmet@firma.com">
+          </div>
+
+          <div class="form-grup">
+            <label for="mesaj">Proje / Talep Detayı:</label>
+            <textarea id="mesaj" rows="3" placeholder="Kısaca ihtiyacınızı yazın..."></textarea>
+          </div>
+
+          <button type="submit" class="gonder-btn">Gönder</button>
+          <p id="form-sonuc" style="margin-top: 10px; font-weight: bold;"></p>
+        </form>
+      </div>
+      
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
